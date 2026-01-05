@@ -1,0 +1,6 @@
+job_title,skills,description
+Python Developer,python django sql,"Backend development using Python and databases"
+Data Analyst,python sql excel,"Data analysis and reporting"
+Web Developer,html css javascript,"Frontend web development"
+Machine Learning Engineer,python machine learning,"Building ML models"
+Software Tester,manual testing,"Testing software applications"
